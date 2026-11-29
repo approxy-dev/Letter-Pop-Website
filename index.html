@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Letter Pop — A candy-bright ABC &amp; 123 adventure for little readers</title>
+<meta name="description" content="Letter Pop is a playful ABC and 123 adventure for ages 3–6. Pop letter bubbles, hear real phonics sounds, win stars and unwrap 24 stickers. Free on Android, works offline, no ads." />
+<meta name="theme-color" content="#fff8ee" />
+<meta property="og:title" content="Letter Pop — Pop letters. Grow a reader." />
+<meta property="og:description" content="A candy-bright ABC & 123 adventure for little readers. 88 levels, 9 alphabet word packs, 24 stickers. Free on Android, fully offline, no ads." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#play">Skip to the game</a>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="Letter Pop home">
+      <span class="brand-cube" aria-hidden="true"><span>L</span><span>P</span></span>
+      <span class="brand-word">Letter<span>Pop</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main">
+      <a href="#play">Play</a>
+      <a href="#modes">Modes</a>
+      <a href="#stickers">Stickers</a>
+      <a href="#grownups">For grown-ups</a>
+    </nav>
+
+    <a class="btn btn-sm btn-primary nav-cta" href="#download">
+      <span class="btn-icon" aria-hidden="true">↓</span> Get the app
+    </a>
+
+    <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#play">Play</a>
+    <a href="#modes">Modes</a>
+    <a href="#stickers">Stickers</a>
+    <a href="#grownups">For grown-ups</a>
+    <a href="#download">Download free</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============================ HERO ============================ -->
+  <section class="hero" id="hero">
+    <div class="hero-sky" aria-hidden="true">
+      <span class="cloud cloud-1"></span>
+      <span class="cloud cloud-2"></span>
+      <span class="cloud cloud-3"></span>
+      <span class="sun"></span>
+      <span class="hill hill-1"></span>
+      <span class="hill hill-2"></span>
+    </div>
+
+    <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+
+    <div class="hero-fallback" aria-hidden="true">
+      <span class="hf hf-a">A</span>
+      <span class="hf hf-b">b</span>
+      <span class="hf hf-c">3</span>
+      <span class="hf hf-d">C</span>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Ages 3–6 · Android · Plays offline</p>
+
+        <h1>
+          Pop the letters.<br />
+          <span class="squiggle">Grow a reader.</span>
+        </h1>
+
+        <p class="hero-lede">
+          Letter Pop turns A to Z and 1 to 9 into a candy-bright popping adventure.
+          Real phonics sounds, stars to win, 24 stickers to unwrap — and a friendly
+          bear who cheers every single try.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-lg btn-primary" href="downloads/Letter-Pop-1.0.apk" download>
+            <span class="btn-icon" aria-hidden="true">↓</span> Download free
+          </a>
+          <a class="btn btn-lg btn-ghost" href="#play">
+            <span class="btn-icon play-dot" aria-hidden="true"></span> Try it right here
+          </a>
+        </div>
+
+        <p class="hero-fine">18 MB · Android 7+ · No ads · No sign-up · Kid-safe by design</p>
+
+        <div class="hero-mobile-tiles" aria-hidden="true">
+          <span class="hm hm-1">A</span>
+          <span class="hm hm-2">b</span>
+          <span class="hm hm-3">3</span>
+          <span class="hm hm-4">C</span>
+        </div>
+      </div>
+
+      <p class="hero-hint" aria-hidden="true">Tap a letter to pop it 🫧</p>
+    </div>
+
+    <div class="trust-bar">
+      <div class="trust"><strong>88</strong><span>levels to explore</span></div>
+      <div class="trust"><strong>9</strong><span>regional word packs</span></div>
+      <div class="trust"><strong>24</strong><span>stickers to unwrap</span></div>
+      <div class="trust"><strong>0</strong><span>ads, accounts or tracking</span></div>
+    </div>
+
+    <div class="wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,52 C240,96 420,6 720,30 C1020,54 1200,92 1440,44 L1440,90 L0,90 Z" fill="#fff8ee"/></svg>
+    </div>
+  </section>
+
+  <!-- ============================ MARQUEE ============================ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>🫧 Pop the letter</span><span>⭐ Win the stars</span><span>🎁 Unwrap the stickers</span><span>🔤 Big ABC</span><span>🔡 Little abc</span><span>🔠 Match Aa</span><span>🔢 123</span><span>🔊 Real phonics</span><span>📍 Your classroom’s words</span>
+      <span>🫧 Pop the letter</span><span>⭐ Win the stars</span><span>🎁 Unwrap the stickers</span><span>🔤 Big ABC</span><span>🔡 Little abc</span><span>🔠 Match Aa</span><span>🔢 123</span><span>🔊 Real phonics</span><span>📍 Your classroom’s words</span>
+    </div>
+  </div>
+
+  <!-- ============================ PLAY DEMO ============================ -->
+  <section class="section play-section" id="play">
+    <div class="shell">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow-mint"><span class="dot"></span> No download needed</p>
+        <h2>Have a go. It’s the real game.</h2>
+        <p class="lede">
+          A tiny taste of the very first level. Tap every letter that the bear asks for,
+          hear the sound, and watch the bubbles burst.
+        </p>
+      </div>
+
+      <div class="play-stage reveal">
+        <div class="play-orbit" aria-hidden="true">
+          <span class="orbit-bubble ob-1">A</span>
+          <span class="orbit-bubble ob-2">b</span>
+          <span class="orbit-bubble ob-3">3</span>
+          <span class="orbit-bubble ob-4">⭐</span>
+        </div>
+
+        <div class="tablet">
+          <div class="tablet-top">
+            <span class="tablet-dot"></span><span class="tablet-dot"></span><span class="tablet-dot"></span>
+          </div>
+
+          <div class="game" id="game">
+            <div class="game-hud">
+              <div class="bear" aria-hidden="true">
+                <span class="bear-ear left"></span>
+                <span class="bear-ear right"></span>
+                <span class="bear-face">🐻</span>
+              </div>
+              <div class="bear-bubble">
+                <p class="prompt" id="prompt"><strong>Find every A</strong> — A for Apple! 🍎</p>
+                <div class="prompt-tools">
+                  <button class="chip-btn" id="hearBtn" type="button">🔊 Hear it</button>
+                  <button class="chip-btn" id="muteBtn" type="button" aria-pressed="false">🔈 Sound on</button>
+                </div>
+              </div>
+              <div class="hud-right">
+                <div class="round-pill">Round <span id="roundNum">1</span>/3</div>
+                <div class="star-pill" id="starPill" aria-label="Stars earned">
+                  <span class="star dim">★</span><span class="star dim">★</span><span class="star dim">★</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tile-grid" id="tileGrid" role="group" aria-label="Letter bubbles"></div>
+
+            <p class="game-foot">
+              <span id="leftCount">2 bubbles left</span>
+              <span class="game-foot-hint">Little taps are always safe — wrong picks never end the game.</span>
+            </p>
+
+            <div class="win-overlay" id="winOverlay" hidden>
+              <div class="win-card">
+                <div class="win-stars" id="winStars">★★★</div>
+                <h3>You popped it!</h3>
+                <p id="winText">Three perfect stars. Barnaby Bear is doing a happy dance.</p>
+                <div class="win-actions">
+                  <button class="btn btn-primary" id="againBtn" type="button">Play again</button>
+                  <a class="btn btn-ghost" href="downloads/Letter-Pop-1.0.apk" download>Get the full app</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="play-note">
+          The app adds 88 levels, letter sounds, three rounds per level and a whole sticker album.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ MODES ============================ -->
+  <section class="section modes-section" id="modes">
+    <div class="shell">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow-grape"><span class="dot"></span> Four ways to play</p>
+        <h2>Big letters, little letters,<br />and the numbers in between.</h2>
+        <p class="lede">
+          Every mode has its own path across the map, so a child can hop between
+          uppercase, lowercase, matching and counting without ever losing their stars.
+        </p>
+      </div>
+
+      <div class="mode-grid">
+        <article class="mode-card reveal" data-tilt style="--card:#ff8a5c; --card-soft:#ffe4d8;">
+          <div class="mode-art">
+            <span class="mode-tile mt-1">A</span>
+            <span class="mode-tile mt-2">B</span>
+            <span class="mode-tile mt-3">C</span>
+          </div>
+          <h3>Big ABC</h3>
+          <p>Meet A to Z in uppercase, with a picture word and its very first sound.</p>
+          <ul class="ticks">
+            <li>Letter names and phonics</li>
+            <li>Picture word on every card</li>
+          </ul>
+        </article>
+
+        <article class="mode-card reveal" data-tilt style="--card:#3bb8ff; --card-soft:#d9f0ff;">
+          <div class="mode-art">
+            <span class="mode-tile mt-1">a</span>
+            <span class="mode-tile mt-3">b</span>
+            <span class="mode-tile mt-2">c</span>
+          </div>
+          <h3>Little abc</h3>
+          <p>The same friendly words, now in lowercase — the shapes children meet in books.</p>
+          <ul class="ticks">
+            <li>Clear, school-style letter shapes</li>
+            <li>Same sounds, new shapes</li>
+          </ul>
+        </article>
+
+        <article class="mode-card reveal" data-tilt style="--card:#7a5cff; --card-soft:#e7e1ff;">
+          <div class="mode-art">
+            <span class="mode-tile mt-1 mt-big">A</span>
+            <span class="mode-arrow" aria-hidden="true">→</span>
+            <span class="mode-tile mt-2">a</span>
+          </div>
+          <h3>Match Aa</h3>
+          <p>“Match big A to little a.” A gentle bridge between the two alphabets.</p>
+          <ul class="ticks">
+            <li>Case-matching puzzles</li>
+            <li>Builds early reading confidence</li>
+          </ul>
+        </article>
+
+        <article class="mode-card reveal" data-tilt style="--card:#2fd3a5; --card-soft:#d6fbf0;">
+          <div class="mode-art">
+            <span class="mode-tile mt-1">1</span>
+            <span class="mode-tile mt-3">2</span>
+            <span class="mode-tile mt-2">3</span>
+          </div>
+          <h3>123</h3>
+          <p>Count the cherries, the balloons and the little fish, then pop the right number.</p>
+          <ul class="ticks">
+            <li>Numbers 0 to 9</li>
+            <li>Counting pictures and spoken words</li>
+          </ul>
+        </article>
+      </div>
+
+      <p class="section-foot reveal">
+        Every level is three short rounds — two bubbles, then three, then four. Nine taps,
+        a happy dance, and a star or three.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================ HOW IT WORKS ============================ -->
+  <section class="section steps-section">
+    <div class="shell">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow-coral"><span class="dot"></span> How it plays</p>
+        <h2>Three taps to a proud little face.</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num" aria-hidden="true">1</div>
+          <div class="step-art" aria-hidden="true">
+            <span class="mini-node">🍭</span>
+            <span class="mini-node">⭐</span>
+            <span class="mini-node">🫧</span>
+          </div>
+          <h3>Pick a bubble on the map</h3>
+          <p>A winding candy path shows what’s next. One tap starts a level — no menus to get lost in.</p>
+        </div>
+
+        <div class="step reveal">
+          <div class="step-num" aria-hidden="true">2</div>
+          <div class="step-art" aria-hidden="true">
+            <span class="mini-tile">B</span>
+            <span class="mini-tile">B</span>
+            <span class="mini-tile">D</span>
+          </div>
+          <h3>Pop what the bear asks for</h3>
+          <p>“Find every B!” Wrong taps get a soft boop and a helpful glow — never a lost game.</p>
+        </div>
+
+        <div class="step reveal">
+          <div class="step-num" aria-hidden="true">3</div>
+          <div class="step-art" aria-hidden="true">
+            <span class="mini-star">★</span>
+            <span class="mini-star">★</span>
+            <span class="mini-star">★</span>
+          </div>
+          <h3>Win stars, unwrap stickers</h3>
+          <p>Stars unlock the next level and fill the sticker album. Twenty-four friends are waiting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ STICKERS ============================ -->
+  <section class="section stickers-section" id="stickers">
+    <div class="stickers-glow" aria-hidden="true"></div>
+    <div class="shell">
+      <div class="section-head section-head-light reveal">
+        <p class="eyebrow eyebrow-mango"><span class="dot"></span> The sticker album</p>
+        <h2>Twenty-four little friends<br />to unwrap.</h2>
+        <p class="lede">
+          Every star a child earns brings the next sticker closer. Unwrap it, meet it,
+          learn one wonderful fact about it — then go hunting for the next.
+        </p>
+      </div>
+
+      <div class="sticker-grid reveal" id="stickerGrid"></div>
+
+      <div class="album-bar reveal">
+        <div class="album-progress">
+          <span class="album-label">Your album</span>
+          <div class="album-track"><span class="album-fill"></span></div>
+        </div>
+        <p class="album-note">Four pages · Woodland, Treats, Sky &amp; Space, Playroom</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ GROWN-UPS ============================ -->
+  <section class="section grownups-section" id="grownups">
+    <div class="shell">
+      <div class="grownups-grid">
+        <div class="grownups-copy reveal">
+          <p class="eyebrow eyebrow-grape"><span class="dot"></span> For grown-ups</p>
+          <h2>Quietly thoughtful,<br />behind the bubbles.</h2>
+          <p class="lede">
+            Letter Pop was made to be handed over with confidence: no accounts, no ads,
+            no analytics, nothing to buy, and it all works with the aeroplane mode on.
+          </p>
+
+          <div class="grownups-points">
+            <div class="gp">
+              <span class="gp-icon">🔒</span>
+              <div><h3>A parent corner, behind a gate</h3><p>Stars, practice tips, mastery per mode and a full reset — locked behind a little maths question.</p></div>
+            </div>
+            <div class="gp">
+              <span class="gp-icon">🌀</span>
+              <div><h3>Gentle Learning, on by default</h3><p>A hint after the very first wobble, and every finished level is celebrated. Challenge mode is there for older kids.</p></div>
+            </div>
+            <div class="gp">
+              <span class="gp-icon">🌙</span>
+              <div><h3>Bedtime friendly</h3><p>A soft dark theme, slower speech, and a reduced-motion switch that calms every wiggle and confetti burst.</p></div>
+            </div>
+            <div class="gp">
+              <span class="gp-icon">🗣️</span>
+              <div><h3>Made for small hands and ears</h3><p>Big touch targets, clear school-style letters, spoken instructions for every screen, and phonics that match the picture.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grownups-art reveal" aria-hidden="true">
+          <div class="phone phone-small">
+            <div class="phone-screen">
+              <div class="mock-parent">
+                <div class="mock-top"><span>Parent corner</span><span class="mock-lock">🔒</span></div>
+                <div class="mock-stats">
+                  <div><strong>42</strong><span>stars</span></div>
+                  <div><strong>19</strong><span>levels</span></div>
+                  <div><strong>92%</strong><span>accuracy</span></div>
+                </div>
+                <div class="mock-chart">
+                  <span style="--h:38%"></span><span style="--h:62%"></span><span style="--h:48%"></span>
+                  <span style="--h:82%"></span><span style="--h:56%"></span><span style="--h:70%"></span>
+                  <span style="--h:90%"></span><span style="--h:64%"></span>
+                </div>
+                <div class="mock-row"><span>Gentle Learning</span><span class="switch on"></span></div>
+                <div class="mock-row"><span>Slow speech</span><span class="switch"></span></div>
+                <div class="mock-row"><span>Reduced motion</span><span class="switch"></span></div>
+                <div class="mock-row"><span>Alphabet pack</span><span class="mock-chip">Your region</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="grownup-badge">🔒 No ads<br />No accounts</div>
+          <div class="grownup-badge badge-2">📴 Works offline</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ DOWNLOAD ============================ -->
+  <section class="section download-section" id="download">
+    <div class="download-sky" aria-hidden="true">
+      <span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span>
+      <span class="bubble b4"></span><span class="bubble b5"></span><span class="bubble b6"></span>
+    </div>
+
+    <div class="shell">
+      <div class="download-grid">
+        <div class="download-copy reveal">
+          <p class="eyebrow eyebrow-coral"><span class="dot"></span> Free on Android</p>
+          <h2>Ready to pop?</h2>
+          <p class="lede">
+            Download Letter Pop once and it’s yours — on the plane, in the car,
+            in the quiet corner of the classroom. Everything lives on the device.
+          </p>
+
+          <div class="download-actions">
+            <a class="btn btn-xl btn-primary" href="downloads/Letter-Pop-1.0.apk" download>
+              <span class="btn-icon" aria-hidden="true">↓</span>
+              <span class="btn-stack"><strong>Download the app</strong><small>Android · 18 MB</small></span>
+            </a>
+            <a class="btn btn-xl btn-ghost" href="#play">
+              <span class="btn-icon play-dot" aria-hidden="true"></span>
+              <span class="btn-stack"><strong>Play the demo</strong><small>No download</small></span>
+            </a>
+          </div>
+
+          <ul class="download-specs">
+            <li><span aria-hidden="true">✅</span> Android 7.0 and up</li>
+            <li><span aria-hidden="true">✅</span> No sign-up, no ads, no purchases</li>
+            <li><span aria-hidden="true">✅</span> 100% offline after install</li>
+          </ul>
+        </div>
+
+        <div class="download-art reveal">
+          <div class="phone phone-hero" id="phoneTilt">
+            <div class="phone-frame">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <div class="mock-home">
+                  <div class="mock-status"><span>9:41</span><span>🫧</span></div>
+                  <div class="mock-home-top">
+                    <span class="mock-bear">🐻</span>
+                    <div class="mock-home-stars">★ 42</div>
+                  </div>
+                  <div class="mock-title">Pick a path!</div>
+                  <div class="mock-map">
+                    <span class="map-node n1">A</span>
+                    <span class="map-node n2">B</span>
+                    <span class="map-node n3">C</span>
+                    <span class="map-node n4">D</span>
+                    <span class="map-node n5 locked">🔒</span>
+                    <svg class="map-path" viewBox="0 0 240 300" aria-hidden="true">
+                      <path d="M40,40 C170,70 190,120 70,150 C-10,180 120,215 200,235" fill="none" stroke="#2fd3a5" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 18" />
+                    </svg>
+                  </div>
+                  <div class="mock-tabs">
+                    <span class="on">ABC</span><span>abc</span><span>Aa</span><span>123</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span class="float-sticker fs-1" aria-hidden="true">🌈</span>
+          <span class="float-sticker fs-2" aria-hidden="true">⭐</span>
+          <span class="float-sticker fs-3" aria-hidden="true">🍎</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="footer">
+  <div class="shell footer-inner">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="#top">
+        <span class="brand-cube" aria-hidden="true"><span>L</span><span>P</span></span>
+        <span class="brand-word">Letter<span>Pop</span></span>
+      </a>
+      <p>A candy-bright ABC &amp; 123 adventure, made with care for little readers everywhere.</p>
+      <p class="footer-made">
+        Designed &amp; built by <strong>Approxy-dev</strong>
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h3>Explore</h3>
+        <a href="#play">Play the demo</a>
+        <a href="#modes">Modes</a>
+        <a href="#stickers">Sticker album</a>
+      </div>
+      <div>
+        <h3>The app</h3>
+        <a href="#download">Download</a>
+        <a href="#grownups">For grown-ups</a>
+        <a href="mailto:approxydev@gmail.com">Support</a>
+      </div>
+      <div>
+        <h3>Say hello</h3>
+        <a href="https://github.com/approxy-dev" target="_blank" rel="noopener noreferrer">
+          <span class="link-ico" aria-hidden="true">◐</span> GitHub
+        </a>
+        <a href="mailto:approxydev@gmail.com">
+          <span class="link-ico" aria-hidden="true">✉</span> approxydev@gmail.com
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="shell footer-bottom">
+    <span>© <span id="year">2026</span> Approxy-dev. Made for small hands.</span>
+    <span>No ads. No accounts. No tracking. Just letters.</span>
+  </div>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

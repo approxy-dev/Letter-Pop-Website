@@ -1,0 +1,14 @@
+# Tool / agent artifacts
+.freebuff/
+.server.pid
+tools/
+
+# Unbundled duplicate APK (site links to Apk/letter-pop-1.0.apk)
+downloads/
+
+# Local environment and OS files
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db
