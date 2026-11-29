@@ -1,0 +1,6 @@
+# Letter Pop — https://letterpopapk.vercel.app/
+# Search and AI discovery crawlers are welcome; no separate opt-outs are configured.
+User-agent: *
+Allow: /
+
+Sitemap: https://letterpopapk.vercel.app/sitemap.xml

@@ -1,0 +1,31 @@
+# Letter Pop
+
+> Letter Pop is a free, offline Android learning game for children ages 3–6. It teaches uppercase and lowercase letters, case matching and counting through bubble-popping levels, stars and a 24-sticker album. A smaller playable demo runs in the browser.
+
+Base URL: https://letterpopapk.vercel.app/
+
+Letter Pop is made by Approxy-dev. The full app has 88 levels, 9 regional word packs and four modes: Big ABC, Little abc, Match Aa and 123. Each level has three short rounds of two, three and four bubbles. The Android app is a 9 MB APK requiring Android 7.0 or later, and it works fully offline after install.
+
+### For parents
+
+- No accounts, no ads, no analytics, no purchases and no tracking.
+- A parent corner sits behind a simple maths gate, with progress, practice tips, mastery per mode and a full reset.
+- Gentle Learning is on by default: a hint appears after the first wobble, and every finished level is celebrated.
+- A bedtime-friendly dark theme, slower speech, reduced motion and regional word packs are available in the app.
+- Support: approxydev@gmail.com
+
+### Web demo
+
+The site includes a browser demo of the first level. It uses on-screen prompts and Web Audio pop effects; it does not use spoken voice-over. The full app adds the longer level set, spoken phonics and the sticker album.
+
+## Site and app
+
+- [Home page and playable demo](index.md): Full product facts, modes, sticker album, privacy notes and download details in Markdown.
+- [Live website](https://letterpopapk.vercel.app/): Human-readable landing page with the browser game.
+- [Android APK v1.0, 9 MB](Apk/letter-pop-1.0.apk): Direct install file for Android 7.0+.
+- [Source code](https://github.com/approxy-dev/Letter-Pop-Website): Website HTML, CSS and JavaScript.
+
+## Discovery files
+
+- [Sitemap](sitemap.xml): Indexable URLs for search engines.
+- [Robots policy](robots.txt): Crawler access rules and sitemap location.
