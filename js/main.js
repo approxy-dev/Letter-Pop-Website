@@ -214,7 +214,6 @@ if (game) {
   const winText = $("#winText");
   const starEls = $$(".star", $("#starPill"));
   const muteBtn = $("#muteBtn");
-  const hearBtn = $("#hearBtn");
 
   const ROUND_TARGETS = [2, 3, 4];
   const TINTS = ["tint-2", "tint-3", "tint-4", "tint-5", "tint-6", ""];
@@ -225,20 +224,6 @@ if (game) {
   let remaining = 0;
   let locked = false;
   let hintTimer = 0;
-
-  function speak(text) {
-    if (!("speechSynthesis" in window)) return;
-    try {
-      window.speechSynthesis.cancel();
-      const utter = new SpeechSynthesisUtterance(text);
-      utter.rate = 0.9;
-      utter.pitch = 1.05;
-      utter.lang = "en-US";
-      window.speechSynthesis.speak(utter);
-    } catch (_) {
-      /* voice is a bonus, never a blocker */
-    }
-  }
 
   function setStars(n) {
     starEls.forEach((el, i) => el.classList.toggle("dim", i >= n));
@@ -367,32 +352,24 @@ if (game) {
         : "Every bubble popped — that’s what counts. Two happy stars!";
     winOverlay.hidden = false;
     Sound.win();
-    speak("You did it! Great popping!");
   }
 
-  function newGame(announce = false) {
+  function newGame() {
     level = LEVELS[rand(LEVELS.length)];
     round = 0;
     mistakes = 0;
     setStars(0);
     winOverlay.hidden = true;
     buildRound();
-    if (announce) {
-      speak(`Find every ${level.letter}. ${level.letter} for ${level.word}.`);
-    }
   }
 
-  $("#againBtn")?.addEventListener("click", () => newGame(true));
+  $("#againBtn")?.addEventListener("click", () => newGame());
 
   muteBtn?.addEventListener("click", () => {
     Sound.enabled = !Sound.enabled;
     muteBtn.textContent = Sound.enabled ? "🔈 Sound on" : "🔇 Sound off";
     muteBtn.setAttribute("aria-pressed", String(!Sound.enabled));
     if (Sound.enabled) Sound.pop(0.5);
-  });
-
-  hearBtn?.addEventListener("click", () => {
-    speak(`${level.letter}. ${level.letter} for ${level.word}. Find every ${level.letter}.`);
   });
 
   newGame();
